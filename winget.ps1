@@ -156,3 +156,7 @@ finally {
 }
 
 Write-Host "Winget installation script finished." -ForegroundColor Green
+
+# Execute the winget.ps1 script
+$scriptPath = $MyInvocation.MyCommand.Path
+& $scriptPath
